@@ -26,4 +26,38 @@ Markdown
 ### Log Out
 * As a logged-in user, I want to log out via an easy-to-find log-out button on the dropdown menu in the nav bar.
 * While on any page of the site:
-   * I can log out of my account and be redirected to a splash page showing all Images so that I can easily log out to keep my information secure.
+   * I can log out of my account and be redirected to a splash page showing all Recipes so that I can easily log out to keep my information secure.
+
+### When I'm on the / page:
+* I can view all recently uploaded recipes as well as their respective ratings
+* Clicking on a recipe will take you to its details page
+* As a logged-in user I want to be able to view specific recipes and the associated reviews
+* As a logged-in user and owner of a recipe I want to be able to edit and delete my recipe as well as edit and delete my ingredients
+
+### When I'm on the /:recipeId page:
+* I can write a review and leave a rating via a 5 star system
+* I can see the associated ingredients with the recipe
+
+### Updating Recipe when on /:recipeId:
+* As a logged-in user, I want to be able to edit my recipe by clicking an Edit button associated with the recipe on the recipe details page.
+
+### Delete Recipe when on /:recipeId:
+* As a logged-in user, I want to be able to delete my recipe by clicking a Delete button associated with the recipe on the recipe details page.
+
+### Create a Review on /:recipeId/review/new:
+* As a logged-in user, I want to be able to write a review and leave a star rating.
+
+### Update a Review on /:recipeId/review/:reviewId/edit:
+* As a logged-in user, I want to be able to update a review that I have written.
+
+### Delete a Review on /:recipeId/review/:reviewId/delete:
+* As a logged-in user, I want to be able to delete a review that I have written
+
+### Create an Ingredient:
+* As a logged-in user, I want to be able to add ingredients to my recipes when I create them
+
+### Update an Ingredient on /:recipeId/ingredient/:ingredientId/edit:
+* As a logged-in user, if I own the recipe I want to be able to click a button and edit an ingredient
+
+### Delete an Ingredient on /:recipeId/ingredient/:ingredientId/delete:
+* As a logged-in user, if I own the recipe I want to be able to click a button and delete an ingredient
