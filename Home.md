@@ -16,7 +16,9 @@ The College Cuisine Project is a clone of [Cooking by NY Times]( that is centere
 
 * Open two terminals, in one cd into the backend and the other cd into the frontend
 
-* In the backend run npm install and run npm start
+* In the backend run pipenv install -r requirements.txt
+
+* Still in the backend run pipenv shell then run flask run
 
 * In the frontend run npm install and run npm start
 
