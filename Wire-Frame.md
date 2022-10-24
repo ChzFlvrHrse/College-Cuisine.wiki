@@ -1,7 +1,7 @@
-# splash
+# Splash Page
 ![Cap Splash](https://user-images.githubusercontent.com/87671074/197639327-38d2ce4a-1828-4316-a744-16deac00908a.png)
 
-# All recipes
+# All Recipes
 ![All Recipe Splash](https://user-images.githubusercontent.com/87671074/197639540-4ae1e6ef-f362-4abc-9168-8e18280c74f3.png)
 
 # Recipe Details
