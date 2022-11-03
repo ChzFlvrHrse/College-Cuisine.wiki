@@ -1,4 +1,4 @@
-## College Cuisine
+# College Cuisine
 
 Welcome to the College Cuisine wiki!
 
