@@ -33,8 +33,7 @@ The College Cuisine Project is a clone of [Cooking by NY Times]( that is centere
 
 ## Environment Info
 ```
-PORT=8000
-DB_FILE=db/dev.db
-JWT_SECRET=«generate_strong_secret_here» 
-JWT_EXPIRES_IN=604800
+DATABASE_URL=sqlite:///dev.db
+FLASK_DEBUG=True
+SECRET_KEY=«generate_strong_secret_here» 
 ```
