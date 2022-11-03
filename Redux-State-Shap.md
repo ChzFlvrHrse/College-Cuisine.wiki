@@ -41,10 +41,10 @@ session: {
                         username
                      ]                         
                    },
-          reviews: {
+           reviews: {
                      [created_at, id, rating, recipeId, review, updated_at, userId, username]
                    },
-          username
+           username
         }
 }
 ```
